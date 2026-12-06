@@ -189,7 +189,7 @@ struct AIClient {
             r.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization")
         } else {
             r.setValue(key, forHTTPHeaderField: "x-api-key")
-            r.setValue("2026-10-21", forHTTPHeaderField: "anthropic-version")
+            r.setValue("2023-06-01", forHTTPHeaderField: "anthropic-version")
         }
         if let b = body {
             r.setValue("application/json", forHTTPHeaderField: "Content-Type")
