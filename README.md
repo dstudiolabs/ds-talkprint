@@ -35,7 +35,9 @@ The app is signed with a Developer ID and notarized by Apple.
 **Homebrew:**
 
 ```sh
-brew install --cask dstudiolabs/tap/ds-talkprint
+brew tap dstudiolabs/tap
+brew trust dstudiolabs/tap   # Homebrew 5 asks to trust third-party taps once
+brew install --cask ds-talkprint
 ```
 
 Requires macOS 14.0 or later, Apple Silicon or Intel.
@@ -71,7 +73,7 @@ the build if a string is missing in any language.
 **DS TalkPrint** — Затисніть ⌥ — говоріть, відпустіть — текст уже біля курсора. Українська й російська, ваші слова й назви, у будь-якій програмі Mac. Безкоштовно, розпізнавання на самому Mac.
 
 - Завантажити: [DS-TalkPrint.dmg](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint.dmg) (або [.zip](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint.zip)), macOS 14.0+, Apple Silicon і Intel.
-- Через Homebrew: `brew install --cask dstudiolabs/tap/ds-talkprint`
+- Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-talkprint`
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-talkprint/>
 
 Безкоштовно, відкритий код (MIT). Працює на вашому Mac, без наших серверів.
