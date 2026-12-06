@@ -47,8 +47,8 @@ Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 — no Xc
 ```sh
 git clone https://github.com/dstudiolabs/ds-talkprint.git
 cd ds-talkprint
-bin/build.sh dictation                # → build/dictation/DS TalkPrint.app (this Mac’s architecture)
-bin/build.sh dictation --universal    # arm64 + x86_64
+bin/build.sh dictation               # → build/dictation/DS TalkPrint.app
+bin/build.sh dictation --universal   # arm64 + x86_64
 ```
 
 Without a signing certificate the app is signed ad-hoc (`SIGN_ID=-`); set `SIGN_ID="Developer ID Application: …"` to use yours.
