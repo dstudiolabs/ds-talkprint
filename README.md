@@ -9,14 +9,14 @@ Hold ⌥, speak, release — the text is already at your cursor. Ukrainian and R
 
 **Download for macOS:** [DS-TalkPrint.dmg](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint.dmg) · **for Windows:** [DS-TalkPrint-Setup.exe](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-talkprint/releases)
 
-<p align="center"><img src="docs/demo.gif" width="720" alt="DS TalkPrint in action — animation from dstudio.com.ua/soft"></p>
+<p align="center"><img src="docs/demo.gif" width="96%" alt="DS TalkPrint in action — animation from dstudio.com.ua/soft"></p>
 
 <p align="center">
   <img src="docs/en-15-hud-listening.png" width="96.0%" alt="DS TalkPrint — dictation pill: listening" title="DS TalkPrint — dictation pill: listening">
 </p>
 <p align="center">
-  <img src="docs/en-12-panel.png" width="40.2%" alt="DS TalkPrint — menu bar panel" title="DS TalkPrint — menu bar panel">
-  <img src="docs/en-18-general-two-langs.png" width="55.8%" alt="DS TalkPrint — settings: general, two languages" title="DS TalkPrint — settings: general, two languages">
+  <img src="docs/en-12-panel.png" width="35.3%" alt="DS TalkPrint — menu bar panel" title="DS TalkPrint — menu bar panel">
+  <img src="docs/en-18-general-two-langs.png" width="49.1%" alt="DS TalkPrint — settings: general, two languages" title="DS TalkPrint — settings: general, two languages">
 </p>
 <p align="center">
   <img src="docs/en-06-settings-recognition.png" width="32.0%" alt="DS TalkPrint — settings: recognition" title="DS TalkPrint — settings: recognition">
