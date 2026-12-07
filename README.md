@@ -1,6 +1,6 @@
 # DS TalkPrint
 
-Hold ⌥, speak, release — the text is already at your cursor. Ukrainian and Russian, your own words and names, in any Mac app. Free, recognized on your Mac.
+Hold ⌥, speak, release — the text is already at your cursor. 41 speech languages, two at once, your own words and names, in any app. Free, recognized on your computer.
 
 [![Latest release](https://img.shields.io/github/v/release/dstudiolabs/ds-talkprint?label=download&color=C6F43F&labelColor=0E0F12)](https://github.com/dstudiolabs/ds-talkprint/releases)
 [![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](#macos)
@@ -29,7 +29,7 @@ Hold the ⌥ key and talk. Let go, and your words are already in Telegram, email
 ## Features
 
 - **One key** — Hold ⌥ — it listens, let go — it inserts. ⌥ combined with another key doesn’t trigger dictation, so your usual shortcuts still work.
-- **Two languages at once** — Listens for Ukrainian and Russian in parallel and picks the one it’s sure of. Or pin them: left ⌥ for one language, right ⌥ for the other.
+- **Two languages at once** — Pick a main language and, if you want, a second one — out of 41. The app tells them apart by itself; on Mac you can also pin them: left ⌥ for one language, right ⌥ for the other.
 - **Your words** — Company names, people, jargon — add them to your dictionary. Fix a word after it’s inserted, and the app learns the name by itself.
 - **Smart cleanup (optional)** — Uses your own AI to drop the “um, basically”, handle “no, not at five, at six” and polish the style. Off until you turn it on.
 - **Ignores passwords** — Never types into password fields. Restores your clipboard exactly as it was, so what you copied isn’t lost.
@@ -95,7 +95,7 @@ the build if a string is missing in any language.
 
 ## Українською
 
-**DS TalkPrint** — Затисніть ⌥ — говоріть, відпустіть — текст уже біля курсора. Українська й російська, ваші слова й назви, у будь-якій програмі Mac. Безкоштовно, розпізнавання на самому Mac.
+**DS TalkPrint** — Затисніть ⌥ — говоріть, відпустіть — текст уже біля курсора. 41 мова мовлення, дві одночасно, ваші слова й назви, у будь-якій програмі. Безкоштовно, розпізнавання на вашому комп’ютері.
 
 - macOS 14.0+ (Apple Silicon і Intel): [DS-TalkPrint.dmg](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint.dmg) (або [.zip](https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/DS-TalkPrint.zip)).
 - Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-talkprint`
