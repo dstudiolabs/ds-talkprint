@@ -26,6 +26,8 @@ Hold ⌥, speak, release — the text is already at your cursor. 41 speech langu
 
 Hold the ⌥ key and talk. Let go, and your words are already in Telegram, email, a document or the terminal. No window switching, no “Start Dictation”, no cloud.
 
+> **Recognition, on your computer:** on macOS 26 and later — Apple’s built-in on-device speech recognition (fast) or the Whisper model; on macOS 14–15 and on Windows — the Whisper model (installed in Components with one button). 41 speech languages, one or two at a time.
+
 ## Features
 
 - **One key** — Hold ⌥ — it listens, let go — it inserts. ⌥ combined with another key doesn’t trigger dictation, so your usual shortcuts still work.
